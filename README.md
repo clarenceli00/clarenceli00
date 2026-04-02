@@ -1,4 +1,7 @@
-## Hi there 👋
+## clarence<br>
+##about me<br>
+how do you create a read me copilot help
+![Static Badge](https://img.shields.io/badge/poop-pee-yellow.svg%3Flogo%3Ddata%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgdmlld0JveD0iMCAwIDQ1IDQ1Ij48cGF0aCBkPSJNNDAgMzJhNiA2IDAgMCAwLTQtMTFoLTFhNiA2IDAgMCAwLTQtMTBoLTFsMS0zYzAtNC00LTgtOC04aC0ybDIgNGMwIDQtNCA3LTggN2gtMWE2IDYgMCAwIDAtNCAxMEg5YTYgNiAwIDAgMC00IDExIDYgNiAwIDAgMCAxIDEzaDMzYTYgNiAwIDAgMCAxLTEzWm0wIDAiIGZpbGw9IiMwMDAiIGZpbGwtb3BhY2l0eT0iMSIgZmlsbC1ydWxlPSJub256ZXJvIi8%2BPC9zdmc%2B)
 
 <!--
 **clarenceli00/clarenceli00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
